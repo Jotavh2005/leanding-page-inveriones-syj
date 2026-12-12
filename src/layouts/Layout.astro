@@ -1,23 +1,25 @@
+---
+import '../styles/global.css';
+import mark from '../assets/inversora-syj.svg';
+---
+
 <!doctype html>
-<html lang="en">
+<html lang="es" data-type="product">
 	<head>
 		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="theme-color" content="#faf5e7" />
+		<meta name="page-type" content="product" />
+		<meta name="site-kind" content="other" />
+		<meta name="description" content="Conoce las ceras Cúbreme para renovar tus pisos. Explora el catálogo y encuentra los productos compatibles con tu superficie." />
+		<meta property="og:title" content="Inversora S&J | Cuidado y restauración de pisos" />
+		<meta property="og:description" content="Explora la línea Cúbreme y encuentra el producto indicado para tu piso." />
+		<meta property="og:type" content="website" />
+		<link rel="icon" type="image/svg+xml" href={mark.src} />
+		<title>Inversora S&J | Cuidado y restauración de pisos</title>
 	</head>
 	<body>
+		<a class="skip-link" href="#contenido">Saltar al contenido</a>
 		<slot />
 	</body>
 </html>
-
-<style>
-	html,
-	body {
-		margin: 0;
-		width: 100%;
-		height: 100%;
-	}
-</style>

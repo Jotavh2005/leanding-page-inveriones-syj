@@ -1,0 +1,21 @@
+---
+interface Props {
+	name: 'arrow' | 'left' | 'right' | 'pin' | 'plus' | 'close' | 'menu' | 'play' | 'sparkle' | 'clock';
+	size?: number;
+}
+
+const { name, size = 24 } = Astro.props;
+---
+
+<svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+	{name === 'arrow' && <path d="M4 12h15m-6-6 6 6-6 6" />}
+	{name === 'left' && <path d="m14 6-6 6 6 6" />}
+	{name === 'right' && <path d="m10 6 6 6-6 6" />}
+	{name === 'pin' && <><path d="M20 10c0 5-8 11-8 11s-8-6-8-11a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="2.5" /></>}
+	{name === 'plus' && <path d="M12 5v14m-7-7h14" />}
+	{name === 'close' && <path d="m6 6 12 12M18 6 6 18" />}
+	{name === 'menu' && <path d="M4 8h16M4 16h16" />}
+	{name === 'play' && <path d="m9 5 11 7-11 7V5Z" />}
+	{name === 'sparkle' && <path d="M12 2c.7 6 3.5 8.8 9.5 9.5-6 .7-8.8 3.5-9.5 9.5-.7-6-3.5-8.8-9.5-9.5 6-.7 8.8-3.5 9.5-9.5Z" />}
+	{name === 'clock' && <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></>}
+</svg>
